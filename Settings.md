@@ -10,7 +10,7 @@ Open **Settings** from the home screen's round buttons.
 | **Systems** | The consoles you play: their emulators and BIOS files. See [Emulators and ROMs](Emulators-and-ROMs). |
 | **Artwork & info** | Where artwork and game info come from, and SteamGridDB. See [Artwork and game info](Artwork-and-game-info). |
 | **General** | How the frontend starts and looks (below). |
-| **Controllers** | The quick-menu button, the Xbox button, the **Controller tester**, Wii Remote motion from the Steam Controller. |
+| **Controllers** | The quick-menu button, the Xbox button, the **Controller tester**. |
 | **Hidden games** | Games you've hidden: unhide them here. |
 | **Add-ons** | Install and set up add-ons. See [Add-ons](Add-ons). |
 | **About** | Your version, updates and the update channel, emulator updates, licences, and **Run the setup guide again**. See [Updates](Updates). |
