@@ -9,14 +9,13 @@ New here? Start with **[Installing](Installing)**, then **[Getting around](Getti
 
 | Page | What's in it |
 |---|---|
-| [Installing](Installing) | Windows, Linux and Steam Deck, where everything goes, removing it |
+| [Installing](Installing) | Setup, where everything goes, removing it |
 | [Getting around](Getting-around) | The home screen, controls, Quick Access, the game menu and the in-game menu |
 | [Your games](Your-games) | Stores and accounts, your own folders, renaming, hiding, favourites and collections |
 | [Emulators and ROMs](Emulators-and-ROMs) | Systems, ROM folders, BIOS files and emulator updates |
 | [Artwork and game info](Artwork-and-game-info) | Covers, backgrounds, logos, descriptions, trailers and SteamGridDB |
 | [Album](Album) | Screenshots and recordings, trimming and exporting them |
-| [Wallpaper mode](Wallpaper-mode) | Ultra Front End as your desktop, with Wallpaper Engine |
-| [Updates](Updates) | How updates install, and the Main and Nightly channels |
+| [Updates](Updates) | How updates install |
 | [Add-ons](Add-ons) | Weather, theme music and more, and writing your own |
 | [Settings](Settings) | What each Settings page holds |
 | [Troubleshooting](Troubleshooting) | When something doesn't work |
