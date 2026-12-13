@@ -16,7 +16,7 @@ New here? Start with **[Installing](Installing)**, then **[Getting around](Getti
 | [Artwork and game info](Artwork-and-game-info) | Covers, backgrounds, logos, descriptions, trailers and SteamGridDB |
 | [Album](Album) | Screenshots and recordings, trimming and exporting them |
 | [Updates](Updates) | How updates install |
-| [Add-ons](Add-ons) | Weather, theme music and more, and writing your own |
+| [Add-ons](Add-ons) | The add-on store (Weather, Theme music, Bambu Lab and more), and writing your own |
 | [Settings](Settings) | What each Settings page holds |
 | [Troubleshooting](Troubleshooting) | When something doesn't work |
 
